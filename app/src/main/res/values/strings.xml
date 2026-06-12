@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartQuiz</string>
+    <string name="start_service">启动悬浮球</string>
+    <string name="stop_service">停止悬浮球</string>
+    <string name="settings">设置</string>
+    <string name="backend_ocr">内置OCR</string>
+    <string name="backend_openai">OpenAI兼容API</string>
+    <string name="backend_zhipu">智谱GLM-4V</string>
+    <string name="backend_volc">火山引擎豆包</string>
+    <string name="save">保存</string>
+    <string name="api_key">API Key</string>
+    <string name="base_url">API地址</string>
+    <string name="model_name">模型名</string>
+    <string name="config_reloaded">配置已热重载</string>
+</resources>
